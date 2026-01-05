@@ -17,6 +17,7 @@ class Plant:
 
 
 if __name__ == "__main__":
+    print("=== Plant Factory Output ===")
     plant_data = [
         {
             "name": "Rose",
